@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,25 +7,45 @@
 
     <meta name="description" content="Academic website of Dr. Hrishikesh Pingulkar, researcher in experimental soft matter physics.">
 
+    <meta property="og:title" content="Dr. Hrishikesh Pingulkar | Soft Matter Physicist">
+    <meta property="og:description" content="Experimental soft matter physics, rheology, and fluid dynamics research at the University of Edinburgh.">
+    <meta property="og:image" content="images/og-preview.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="images/favicon.ico">
+
     <title>Dr. Hrishikesh Pingulkar | Soft Matter Physicist</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
     <header class="site-header">
 
         <a class="wordmark" href="#home">
             Dr. Hrishikesh Pingulkar
         </a>
 
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
         <nav>
             <a href="#about">About</a>
-            <a href="#research">Research</a>
+            <a href="academic-research.html">Academic Research</a>
+            <a href="industrial-research.html">Industrial Research &amp; Consultancy</a>
+            <a href="teaching.html">Teaching</a>
             <a href="publications.html">Publications</a>
             <a href="resume.pdf">Résumé</a>
+            <a href="#contact">Contact</a>
         </nav>
 
     </header>
@@ -36,6 +55,10 @@
 
         <!-- Homepage hero -->
         <section id="home" class="hero">
+
+            <video class="hero-media" autoplay muted loop playsinline poster="images/profile.jpg">
+                <source src="images/lab-loop.mp4" type="video/mp4">
+            </video>
 
             <div class="hero-overlay"></div>
 
@@ -50,13 +73,11 @@
                 </h1>
 
                 <h2>
-                    Experimental Soft Matter Physics |
-                    Rheology | Fluid Dynamics
-                </h2>
+                    Mechanical engineer turned soft matter physicist
+                                    </h2>
 
                 <p class="hero-description">
-                    Exploring the physics of soft matter through experiments.
-                </p>
+                                    </p>
 
                 <a href="#about" class="scroll-link">
                     SCROLL TO EXPLORE ↓
@@ -71,16 +92,14 @@
         </section>
 
 
-        <!-- About section with experimental photo collage -->
+        <!-- About -->
         <section id="about" class="about-section">
 
             <div class="about-collage" aria-hidden="true">
-
                 <div class="collage-image image-one"></div>
                 <div class="collage-image image-two"></div>
                 <div class="collage-image image-three"></div>
                 <div class="collage-image image-four"></div>
-
             </div>
 
             <div class="about-overlay"></div>
@@ -110,10 +129,10 @@
                     with practical and industrial applications.
                 </p>
 
-                <p>
-                    I am currently a Postdoctoral Research Associate
-                    working on industry collaboration at the School of
-                    Physics and Astronomy, University of Edinburgh.
+                <p class="about-tagline">
+                    Currently a Postdoctoral Research Associate at the
+                    School of Physics and Astronomy, University of Edinburgh —
+                    working at the interface of academic and industrial research.
                 </p>
 
             </div>
@@ -121,94 +140,66 @@
         </section>
 
 
-        <!-- Research section -->
-        <section id="research" class="content-section research-section">
+        <!-- Background: position + education merged into one flowing section -->
+        <section id="background" class="content-section background-section">
 
-            <p class="section-label">RESEARCH INTERESTS</p>
+        <h2>EDUCATION</h2>
 
-            <h2>Research</h2>
+        <div class="timeline">
 
-            <div class="research-grid">
 
-                <div class="research-item">
-                    <h3>Soft Matter Physics</h3>
-                    <p>
-                        Colloidal systems, complex fluids and
-                        viscoelastic materials.
-                    </p>
+            <div class="timeline-item">
+                <span class="timeline-year">Ph.D.</span>
+                <div>
+                    <h3>Rheology</h3>
+                    <p>Doctoral research in experimental rheology and soft matter physics.</p>
                 </div>
-
-                <div class="research-item">
-                    <h3>Fluid Mechanics</h3>
-                    <p>
-                        Interfacial flows, liquid transfer,
-                        drop dynamics and fluid instabilities.
-                    </p>
-                </div>
-
-                <div class="research-item">
-                    <h3>Rheology & Microfluidics</h3>
-                    <p>
-                        Experimental investigations of
-                        non-Newtonian fluid behaviour.
-                    </p>
-                </div>
-
             </div>
 
-        </section>
+            <div class="timeline-item">
+                <span class="timeline-year">M.Tech.</span>
+                <div>
+                    <h3>Mechanical Engineering</h3>
+                    <p>Specialisation in Thermal Engineering.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="timeline-year">B.E.</span>
+                <div>
+                    <h3>Mechanical Engineering</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
 
 
-        <!-- Current position -->
-        <section class="content-section position-section">
-
-            <p class="section-label">CURRENT POSITION</p>
-
-            <h2>University of Edinburgh</h2>
-
-            <p>
-                Postdoctoral Research Associate for Industry Collaboration
-                <br>
-                School of Physics and Astronomy
-                <br>
-                University of Edinburgh
-            </p>
-
-        </section>
 
 
-        <!-- Education -->
-        <section id="education" class="content-section education-section">
+        <!-- Contact -->
+        <section id="contact" class="content-section contact-section">
 
-            <p class="section-label">ACADEMIC BACKGROUND</p>
+            <p class="section-label">GET IN TOUCH</p>
 
-            <h2>Education</h2>
-
-            <p>
-                <strong>Ph.D. in Rheology</strong>
-            </p>
+            <h2>Contact</h2>
 
             <p>
-                <strong>M.Tech. in Mechanical Engineering</strong><br>
-                Specialisation in Thermal Engineering
+                I'm always happy to hear from fellow researchers, prospective
+                students, and collaborators. Feel free to reach out:
             </p>
 
-            <p>
-                <strong>B.E. in Mechanical Engineering</strong>
-            </p>
+            <p class="contact-email">h.pingulkar [at] ed.ac.uk</p>
 
         </section>
 
     </main>
 
 
-    <!-- Footer -->
     <footer>
-
         <p>© 2026 Dr. Hrishikesh Pingulkar</p>
-
         <p>University of Edinburgh</p>
-
     </footer>
 
 </body>
