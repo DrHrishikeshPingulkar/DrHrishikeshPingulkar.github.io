@@ -1,47 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Academic Research — Dr. Hrishikesh Pingulkar.">
-  <title>Academic Research | Dr. Hrishikesh Pingulkar</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic research of Dr. Hrishikesh Pingulkar in rheology, microfluidics and the physics of drying.">
+
+    <title>Academic Research | Dr. Hrishikesh Pingulkar</title>
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="inner-page ">
-<header class="site-header">
-  <a class="wordmark" href="index.html">Dr. Hrishikesh Pingulkar</a>
-  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <nav class="site-nav">
-    <a href="about.html">About</a>
-    <a href="academic-research.html">Academic Research</a>
-    <a href="industrial-research.html">Industrial Research &amp; Consultancy</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="publications.html">Publications</a>
-    <a href="resume.pdf">Résumé</a>
-  </nav>
-</header>
-<main>
-  <section class="page-banner">
-    <div class="page-banner-overlay"></div>
-    <div class="page-banner-content"><p class="eyebrow">RESEARCH</p><h1>Academic Research</h1><p>Experimental investigations of soft matter and complex fluid systems.</p></div>
-  </section>
-  <section class="page-content section-wrap">
-    <div class="prose">
-      <h2>Research interests</h2>
-      <p>My research spans several areas of experimental soft matter physics. The themes below provide an overview of my interests; individual projects and case studies can be added as the website develops.</p>
-    </div>
-    <div class="topic-grid">
-      <article class="topic-card"><h3>Soft Matter Physics</h3><p>Colloidal systems, complex fluids and viscoelastic materials.</p></article>
-      <article class="topic-card"><h3>Rheology</h3><p>Experimental investigation of the flow and deformation of complex materials.</p></article>
-      <article class="topic-card"><h3>Microfluidics</h3><p>Small-scale fluid flows and experimental platforms for studying complex fluids.</p></article>
-      <article class="topic-card"><h3>Fluid Dynamics</h3><p>Interfacial flows, drop dynamics, fluid instabilities and liquid transfer.</p></article>
-      <article class="topic-card"><h3>Colloidal Science</h3><p>Experimental studies of colloidal systems and their behaviour.</p></article>
-      <article class="topic-card"><h3>Physics of Drying</h3><p>Understanding the physical processes involved in drying complex fluids and suspensions.</p></article>
-    </div>
-    <p class="editor-note">Add descriptions of specific projects, methods, collaborators and selected results here.</p>
-  </section>
-</main>
-<footer class="site-footer"><span>© 2026 Dr. Hrishikesh Pingulkar</span><span>University of Edinburgh</span></footer>
-<script src="script.js"></script>
+
+<body class="subpage">
+
+    <header class="site-header">
+        <a class="wordmark" href="index.html">Dr. Hrishikesh Pingulkar</a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </label>
+
+        <nav aria-label="Main navigation">
+            <a href="academic-research.html" aria-current="page">Academic Research</a>
+            <a href="industrial-research.html">Industrial Research &amp; Consultancy</a>
+            <a href="teaching.html">Teaching</a>
+            <a href="publications.html">Publications</a>
+            <a href="resume.pdf">Résumé</a>
+        </nav>
+    </header>
+
+    <main class="research-page">
+
+        <section class="research-intro">
+            <p class="section-label"></p>
+            <h1>Academic Research</h1>
+            <p>Experimental investigations of soft matter and complex fluid systems.</p>
+        </section>
+
+        <section class="research-feature" id="rheology">
+            <div class="research-feature-media">
+                <img src="images/rheology.gif"
+                     alt="Rheology research animation"
+                     width="800" height="600">
+            </div>
+
+            <div class="research-feature-content">
+                <p class="section-label"></p>
+                <h2>Rheology</h2>
+                <!-- Add your description here later. -->
+
+                <div class="research-articles">
+                    <h3>Related articles</h3>
+                    <p>Links to articles will be added here.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="research-feature reverse" id="microfluidics">
+            <div class="research-feature-media">
+                <img src="images/microfluidics.gif"
+                     alt="Microfluidics research animation"
+                     loading="lazy"
+                     width="800" height="600">
+            </div>
+
+            <div class="research-feature-content">
+                <p class="section-label"></p>
+                <h2>Microfluidics</h2>
+                <!-- Add your description here later. -->
+
+                <div class="research-articles">
+                    <h3>Related articles</h3>
+                    <p>Links to articles will be added here.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="research-feature" id="drying">
+            <div class="research-feature-media">
+                <img src="images/drying.gif"
+                     alt="Physics of drying research animation"
+                     loading="lazy"
+                     width="800" height="600">
+            </div>
+
+            <div class="research-feature-content">
+                <p class="section-label"></p>
+                <h2>Physics of drying</h2>
+                <!-- Add your description here later. -->
+
+                <div class="research-articles">
+                    <h3>Related articles</h3>
+                    <p>Links to articles will be added here.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Dr. Hrishikesh Pingulkar</p>
+    </footer>
+
 </body>
 </html>
